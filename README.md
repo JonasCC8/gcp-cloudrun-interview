@@ -137,4 +137,3 @@ terraform -chdir=terraform destroy -auto-approve \
 ```
 =======
 # gcp-cloudrun-interview
->>>>>>> a82a3958bf39ac8cdadf464e88f653875b5b9769
