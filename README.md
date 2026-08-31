@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Hello World en GCP Cloud Run
 
 Prueba técnica que demuestra contenerización, infraestructura como código y CI/CD. La aplicación expone `GET /` y `GET /health`.
