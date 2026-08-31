@@ -1,0 +1,6 @@
+project_id            = "mi-proyecto-gcp"
+region                = "us-central1"
+service_name          = "hello-world"
+repository_id         = "apps"
+image_tag              = "reemplazar-por-sha"
+allow_unauthenticated = true
